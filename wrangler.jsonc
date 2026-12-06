@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "rapor-digital-rq1",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "data_rq",
+			"database_id": "43403728-0f04-440b-954a-11a99285e08c"
+		}
+	]
+}
